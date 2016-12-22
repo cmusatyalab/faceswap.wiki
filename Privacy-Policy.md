@@ -4,20 +4,26 @@ This privacy policy governs your use of the software application FaceSwap (“Ap
  
 ###User Provided Information 
 You do not provide any information when you download and use this app.
-Automatically Collected Information 
+
+###Automatically Collected Information 
 We do not automatically collect, use, nor store any information.
+
 ###Does the Application collect precise real time location information of the device?
 This Application does not collect precise information about the location of your mobile device.
+
 ###Do third parties see and/or have access to information obtained by the Application?
 No.
+
 ###What are my opt-out rights?
-You can stop all collection of information by the Application easily by uninstalling the Application. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.  
-Data Retention Policy, Managing Your Information
+You can stop all collection of information by the Application easily by uninstalling the Application. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+  
+###Data Retention Policy, Managing Your Information
 We do not retain nor store your information.
 
 ###Children
 We do not use the Application to knowingly solicit data from or market to children under the age of 13. 
-Changes
+
+###Changes
 This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy onto the Google Play Store. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes. 
  
 ###Your Consent
