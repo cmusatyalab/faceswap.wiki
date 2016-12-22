@@ -6,7 +6,7 @@ This privacy policy governs your use of the software application FaceSwap (“Ap
 You do not provide any information when you download and use this app.
 
 ###Automatically Collected Information 
-We do not automatically collect, use, nor store any information.
+This application access your camera when you launch the demo. But we do not automatically collect, use, nor store any information.
 
 ###Does the Application collect precise real time location information of the device?
 This Application does not collect precise information about the location of your mobile device.
